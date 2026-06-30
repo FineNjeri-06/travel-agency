@@ -1,0 +1,6 @@
+{
+"liveServerLite.https": true,
+"liveServerLite.https.port": 3443,
+"liveServerLite.https.autoGenerateCert": true,
+"liveServerLite.https.domain": "localhost"
+}

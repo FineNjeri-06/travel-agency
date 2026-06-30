@@ -1,0 +1,8 @@
+{
+    "liveServer.settings.https":{
+        "enable": false,
+        "cert": "/c/Users/hp/oneDrive/Desktop/localhost.pem",
+        "key": "/c/Users/hp/oneDrive/Desktop/local.key",
+        "passphrase": "PRIVATE"
+    }
+}
